@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    cursor: none;
+  }
+  
+  body {
+    @apply bg-midnight text-gray-300 antialiased overflow-x-hidden;
+  }
+
+  a, button, [role="button"] {
+    cursor: none !important;
+  }
+}
+
+@layer utilities {
+  .bg-grid-custom {
+    @apply bg-grid-pattern;
+    background-size: 40px 40px;
+    background-attachment: scroll;
+  }
+}
