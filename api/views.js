@@ -1,9 +1,12 @@
-import { kv } from '@vercel/kv';
+import { Redis } from '@upstash/redis';
 
 export default async function handler(request, response) {
   try {
+    // Initialize Upstash Redis from environment variables
+    const redis = Redis.fromEnv();
+    
     // Atomically increment the 'portfolio_views' key by 1
-    const views = await kv.incr('portfolio_views');
+    const views = await redis.incr('portfolio_views');
     
     // Return the updated count securely
     return response.status(200).json({ views: views });
