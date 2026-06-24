@@ -2,8 +2,11 @@ import { Redis } from '@upstash/redis';
 
 export default async function handler(request, response) {
   try {
-    // Initialize Upstash Redis from environment variables
-    const redis = Redis.fromEnv();
+    // Initialize Upstash Redis supporting both Vercel KV and Upstash variable names
+    const redis = new Redis({
+      url: process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL,
+      token: process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN,
+    });
     
     // Atomically increment the 'portfolio_views' key by 1
     const views = await redis.incr('portfolio_views');
