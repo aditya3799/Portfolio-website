@@ -28,7 +28,7 @@ const Hero = () => {
           </div>
           
           <div className="flex flex-wrap items-center gap-4 mt-4">
-            <a href="https://t.co/wzDWNFYtTT" target="_blank" rel="noopener noreferrer">
+            <a href="https://drive.google.com/file/d/1UWOQ0QDLCvtGHYIEb7SGBC2jpXWLjke7/view?usp=sharing" target="_blank" rel="noopener noreferrer">
               <MagneticButton className="bg-peacock hover:bg-peacock-dark text-white px-8 py-3.5 rounded-lg font-semibold flex items-center gap-2 transition-colors shadow-lg shadow-peacock/20">
                 <FileText size={18} />
                 Download Resume

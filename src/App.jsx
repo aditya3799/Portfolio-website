@@ -6,6 +6,7 @@ import Hero from './components/Hero';
 import SkillsMatrix from './components/SkillsMatrix';
 import ExperienceTimeline from './components/ExperienceTimeline';
 import EducationSection from './components/EducationSection';
+import ResearchSection from './components/ResearchSection';
 import ProjectsBento from './components/ProjectsBento';
 import BeyondTerminal from './components/BeyondTerminal';
 import Footer from './components/Footer';
@@ -36,6 +37,7 @@ function App() {
         <Hero />
         <SkillsMatrix />
         <ExperienceTimeline />
+        <ResearchSection />
         <EducationSection />
         <ProjectsBento />
         <BeyondTerminal />
