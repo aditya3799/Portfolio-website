@@ -11,6 +11,7 @@ import ProjectsBento from './components/ProjectsBento';
 import BeyondTerminal from './components/BeyondTerminal';
 import Footer from './components/Footer';
 import DataNexus from './components/DataNexus';
+import ContributionGraph from './components/ContributionGraph';
 
 function App() {
   return (
@@ -41,6 +42,7 @@ function App() {
         <EducationSection />
         <ProjectsBento />
         <BeyondTerminal />
+        <ContributionGraph />
       </main>
       <Footer />
     </div>
