@@ -8,19 +8,19 @@ const CONTRIBUTIONS_QUERY = `
         totalPullRequestContributions
         totalPullRequestReviewContributions
         commitContributionsByRepository(maxRepositories: 50) {
-          repository { nameWithOwner url }
+          repository { nameWithOwner url isPrivate }
           contributions { totalCount }
         }
         issueContributionsByRepository(maxRepositories: 50) {
-          repository { nameWithOwner url }
+          repository { nameWithOwner url isPrivate }
           contributions { totalCount }
         }
         pullRequestContributionsByRepository(maxRepositories: 50) {
-          repository { nameWithOwner url }
+          repository { nameWithOwner url isPrivate }
           contributions { totalCount }
         }
         pullRequestReviewContributionsByRepository(maxRepositories: 50) {
-          repository { nameWithOwner url }
+          repository { nameWithOwner url isPrivate }
           contributions { totalCount }
         }
       }
@@ -78,6 +78,9 @@ export default async function handler(request, response) {
     ];
     const repositoriesByName = new Map();
     repositoryGroups.flat().forEach(({ repository, contributions }) => {
+      const owner = repository.nameWithOwner.split('/')[0].toLowerCase();
+      if (repository.isPrivate || owner === GITHUB_USERNAME.toLowerCase()) return;
+
       const existing = repositoriesByName.get(repository.nameWithOwner) || {
         nameWithOwner: repository.nameWithOwner,
         url: repository.url,

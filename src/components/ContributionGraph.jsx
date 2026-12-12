@@ -82,7 +82,7 @@ const ContributionGraph = () => {
                     ))}
                     {activity.otherRepositoriesCount > 0 && <>, and {activity.otherRepositoriesCount} other {activity.otherRepositoriesCount === 1 ? 'repository' : 'repositories'}</>}
                   </p>
-                ) : <p>No public repository activity in this period.</p>}
+                ) : <p>No external open-source repository contributions in this period.</p>}
               </div>
 
               <div className="activity-breakdown">
