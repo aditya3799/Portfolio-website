@@ -28,10 +28,7 @@
   letter-spacing: -.04em;
 }
 
-.contributions-subtitle {
-  margin: .6rem 0 0;
-  color: #94a3b8;
-}
+.contributions-subtitle { margin: .6rem 0 0; color: #94a3b8; }
 
 .contributions-profile {
   display: inline-flex;
@@ -50,7 +47,7 @@
 .contributions-profile:hover { border-color: #38bdf8; color: #fff; }
 
 .contributions-card {
-  padding: 1.25rem;
+  padding: 1.5rem;
   border: 1px solid rgba(148, 163, 184, .16);
   border-radius: .9rem;
   background: rgba(11, 15, 25, .62);
@@ -60,36 +57,40 @@
 .contributions-summary {
   display: flex;
   align-items: baseline;
-  gap: .35rem;
-  margin-bottom: 1rem;
+  gap: .4rem;
+  margin-bottom: 1.25rem;
   color: #94a3b8;
   font-size: .85rem;
 }
 
-.contributions-summary strong { color: #e2e8f0; font-weight: 600; }
-
-.contributions-scroll { overflow-x: auto; padding-bottom: .4rem; }
-.contributions-calendar { min-width: 700px; }
-.contributions-months { display: grid; grid-template-columns: repeat(53, 1fr); margin: 0 0 .5rem 2.5rem; color: #94a3b8; font-size: .68rem; }
-.contributions-body { display: flex; gap: .55rem; }
-.contributions-weekdays { display: grid; grid-template-rows: repeat(7, 11px); gap: 3px; color: #64748b; font-size: .62rem; line-height: 11px; }
-.contributions-weeks { display: flex; gap: 3px; }
-.contributions-week { display: grid; grid-template-rows: repeat(7, 11px); gap: 3px; }
-.contribution-day { display: block; width: 11px; height: 11px; border-radius: 3px; }
-.contribution-day--0 { background: #17212b; }
-.contribution-day--1 { background: #075985; }
-.contribution-day--2 { background: #0369a1; }
-.contribution-day--3 { background: #0284c7; }
-.contribution-day--4 { background: #38bdf8; }
-.contributions-legend { display: flex; align-items: center; justify-content: flex-end; gap: .3rem; margin-top: .9rem; color: #94a3b8; font-size: .68rem; }
-.contributions-legend i { width: 10px; height: 10px; border-radius: 3px; }
+.contributions-summary strong { color: #e2e8f0; font-size: 1rem; font-weight: 600; }
+.activity-overview { display: grid; grid-template-columns: minmax(0, 1fr) minmax(340px, .9fr); align-items: center; gap: 2rem; }
+.activity-repositories { align-self: start; padding-top: .5rem; }
+.activity-repositories h3 { margin: 0 0 .75rem; color: #cbd5e1; font: 600 .78rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .08em; text-transform: uppercase; }
+.activity-repositories p { margin: 0; max-width: 38rem; color: #94a3b8; font-size: 1rem; line-height: 1.9; overflow-wrap: anywhere; }
+.activity-repositories a { color: #7dd3fc; text-decoration: none; }
+.activity-repositories a:hover { color: #fff; text-decoration: underline; }
+.activity-breakdown { display: flex; justify-content: center; }
+.activity-radar { position: relative; width: 340px; height: 310px; }
+.activity-radar svg { position: absolute; top: 35px; left: 50px; width: 240px; height: 240px; overflow: visible; }
+.radar-grid { fill: none; stroke: rgba(148, 163, 184, .22); stroke-width: 1; }
+.radar-axis { stroke: rgba(148, 163, 184, .2); stroke-width: 1; }
+.radar-data { fill: rgba(56, 189, 248, .28); stroke: #38bdf8; stroke-width: 2; stroke-linejoin: round; }
+.radar-label { position: absolute; display: flex; flex-direction: column; gap: .15rem; color: #94a3b8; font-size: .69rem; line-height: 1.2; white-space: nowrap; }
+.radar-label strong { color: #e2e8f0; font-size: .95rem; font-weight: 700; }
+.radar-label--top { top: 0; left: 50%; align-items: center; transform: translateX(-50%); }
+.radar-label--right { top: 50%; right: 0; align-items: flex-start; transform: translateY(-50%); }
+.radar-label--bottom { bottom: 0; left: 50%; align-items: center; transform: translateX(-50%); }
+.radar-label--left { top: 50%; left: 0; align-items: flex-end; transform: translateY(-50%); }
 .contributions-message { margin: .25rem 0; color: #94a3b8; font-size: .9rem; }
 .contributions-message a { color: #38bdf8; }
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .contributions-section { padding-top: 3.5rem; }
   .contributions-heading { align-items: flex-start; flex-direction: column; }
-  .contributions-card { padding: 1rem; }
+  .contributions-card { padding: 1.15rem; }
+  .activity-overview { grid-template-columns: 1fr; gap: 1rem; }
+  .activity-radar { width: min(340px, 100%); margin: 0 auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
