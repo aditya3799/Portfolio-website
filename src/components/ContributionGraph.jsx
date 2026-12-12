@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Github, ExternalLink } from 'lucide-react';
+import { GitBranch, ExternalLink } from 'lucide-react';
 import './ContributionGraph.css';
 
 const LEVEL_CLASSES = {
@@ -49,7 +49,7 @@ const ContributionGraph = () => {
           <p className="contributions-subtitle">A live snapshot of my work and activity on GitHub.</p>
         </div>
         <a className="contributions-profile" href="https://github.com/aditya3799" target="_blank" rel="noopener noreferrer">
-          <Github size={17} />
+          <GitBranch size={17} />
           <span>View GitHub</span>
           <ExternalLink size={14} />
         </a>
