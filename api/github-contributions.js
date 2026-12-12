@@ -46,7 +46,9 @@ export default async function handler(request, response) {
     response.setHeader('Cache-Control', 's-maxage=3600, stale-while-revalidate=86400');
     return response.status(200).json(payload.data.user.contributionsCollection.contributionCalendar);
   } catch (error) {
-    console.error('GitHub contributions request failed:', error);
+    // Avoid logging request errors here: some runtimes include header values in
+    // Headers.append errors, which could expose the GitHub token in deployment logs.
+    console.error('GitHub contributions request failed.');
     return response.status(502).json({ error: 'Could not load GitHub contributions.' });
   }
 }
