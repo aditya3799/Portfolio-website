@@ -23,12 +23,12 @@ const Hero = () => {
               Building intelligent systems and scalable infrastructure.
             </h1>
             <p className="text-gray-400 text-lg leading-relaxed max-w-lg">
-              I specialize in bridging the gap between complex data and real-world automation. Currently engineering enterprise AI solutions at Syngenta, my focus is on designing robust backend architectures and scalable data pipelines.
+              I specialize in bridging the gap between complex data and real-world automation. Currently engineering enterprise AI solutions at Syngenta, my focus is on researching kernels and inferencing engines.
             </p>
           </div>
           
           <div className="flex flex-wrap items-center gap-4 mt-4">
-            <a href="https://drive.google.com/file/d/1UWOQ0QDLCvtGHYIEb7SGBC2jpXWLjke7/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+            <a href="https://drive.google.com/file/d/1a4y7r-dagwH_I8LDdq0hV0CRS39awy0h/view?usp=sharing" target="_blank" rel="noopener noreferrer">
               <MagneticButton className="bg-peacock hover:bg-peacock-dark text-white px-8 py-3.5 rounded-lg font-semibold flex items-center gap-2 transition-colors shadow-lg shadow-peacock/20">
                 <FileText size={18} />
                 Download Resume
